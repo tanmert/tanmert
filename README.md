@@ -19,7 +19,7 @@ Mesleğin içinden gelen ihtiyaçları koda dökmeyi seviyorum: **harita ofisler
 
 - Kadastro ölçümleri, ifraz ve 3194 sayılı Kanun 18. madde parselasyon uygulamaları
 - GNSS / Total Station arazi ölçümleri ve koordinat dönüşümleri
-- Drone tabanlı fotogrametri ve saha izleme
+- Drone tabanlı fotogrametri, modelleme, çizim ve saha izleme
 - Topografik harita, rölöve ve yapı ruhsatı dokümantasyonu
 - Nokta bulutu işleme, kesit ve çizim araçları
 - Harita ofislerine yönelik SaaS ve masaüstü CAD yazılımı geliştirme
@@ -47,7 +47,7 @@ Mesleğin içinden gelen ihtiyaçları koda dökmeyi seviyorum: **harita ofisler
 
 ## 📜 Mesleki Bilgiler
 
-- Lisanslı Harita Mühendisi, HKMO Sicil No: 9494
+- Harita Mühendisi, HKMO Sicil No: 9494
 - 3. kademe basketbol antrenörlük belgesi 🏀
 
 ## 📫 İletişim
