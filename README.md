@@ -43,7 +43,7 @@ Mesleğin içinden gelen ihtiyaçları koda dökmeyi seviyorum: **harita ofisler
 
 </div>
 
-**Mesleki yazılımlar:** AutoCAD · Netcad · QGIS · GNSS/PPK çözümleri
+**Mesleki yazılımlar:** AutoCAD · Netcad · GNSS/PPK çözümleri
 
 ## 📜 Mesleki Bilgiler
 
